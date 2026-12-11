@@ -2,7 +2,7 @@
 
 **Phase:** 1 — Python Foundations
 **Atom:** 1.4 — Basic operators: arithmetic, comparison, logical
-**Status:** solved — the reference solution is in `quote_checker.py`; evidence is still open
+**Status:** solved — solution, drills, tickets, platform exercises and evidence are in this folder
 **Folder:** `projects/phase-01-core/1.4-quote-checker/`
 
 ## Realism Contract
@@ -109,7 +109,7 @@ deposit_third
 deposit_check
 ```
 
-One name per line, 17 lines in total. Copy the whole echo into `output.txt` when you finish.
+Copy the whole session into `output.txt` when you finish, prompts included. A real transcript cannot be retyped by accident.
 
 ### 4. Constraints — no time travel
 
@@ -154,13 +154,14 @@ Work in order. Do not start the next milestone until the current one is right.
 
 - Build `deposit_base`, `deposit_remainder`, the three parts and `deposit_check`.
 - **Done when:** the six names echo `33`, `1`, `34`, `33`, `33`, `True`.
-- Then change `payers` to `4` in memory only. The base becomes `25`, the remainder `0`, all three parts `25`, and the check stays `True`. Change it back.
+- Then change `payers` to `4` in memory only. The base becomes `25`, the remainder `0`, and all three parts become `25`.
+- **Expect `deposit_check` to become `False`.** Three parts of 25 make 75, not 100. The file splits the deposit three ways only, so a fourth payer has no slot yet. This is the honest limit of atom 1.4. Ticket T-3 adds the fourth part by hand. Change `payers` back to `3`.
 
 ### M5 — Evidence
 
 - Run the file in interactive mode.
 - Type the 17 names in the required order.
-- Paste the real echo into `output.txt`. Do not retype it.
+- Copy the real session into `output.txt`. Do not retype it.
 - Run the five breaks in the success criteria below.
 - Write each break, its error or wrong value, and its fix into `breaks.md`.
 - **Done when:** `output.txt` and `breaks.md` exist and hold real output, and the 17 values match the success table.
@@ -201,7 +202,7 @@ You must run all five. Record each result in `breaks.md`.
 |---|---|---|---|
 | 1. Policy ceiling | Set `discount_pct = 0.15` | `within_policy` and `approved` become `False`; the net total still computes | `<=` at the boundary, and `and` joins two verdicts |
 | 2. Budget | Set `budget = 100.0` | `within_budget` and `approved` become `False` | one false operand makes `and` false |
-| 3. Deposit split | Set `payers = 4` | base `25`, remainder `0`, all parts `25`, check `True` | `//` and `%` keep the split exact for any payer count |
+| 3. Deposit split | Set `payers = 4` | base `25`, remainder `0`, all three parts `25`, and `deposit_check` becomes `False` | `//` and `%` divide any count exactly, but the file has only three slots; the parts must be rebuilt for a new payer count |
 | 4. Float equality | Type `net_total == 108.7065` | `False` | never compare money floats with `==` |
 | 5. Zero trap | Set `qty_a = 0`, then type `unit_a * (qty_a or 1)` | `12.5`, not `0.0` | `or` returns an operand and hides a real zero |
 
@@ -219,7 +220,7 @@ After each break, put the value back. The final file must match the spec.
 
 - [ ] All 17 values match table A.
 - [ ] All 5 breaks are recorded in `breaks.md`.
-- [ ] `output.txt` holds the real 17-line echo.
+- [ ] `output.txt` holds the real session with all 17 values, prompts included.
 - [ ] The atom note links this folder and pastes the same echo.
 - [ ] A reader can open the folder and see what the file does, why, and how it fails.
 
@@ -231,8 +232,9 @@ After each break, put the value back. The final file must match the spec.
 | `quote_checker.py` | solved | constants and the 17 named expressions, with no later-atom tools |
 | `drills.md` | ready | C.1 nano-drills and their answers |
 | `tickets.md` | ready | C.2 junior tickets and their answer key |
-| `output.txt` | to add at M5 | the real REPL echo |
-| `breaks.md` | to add at M5 | the five breaks and their results |
+| `platform-exercises.md` | ready | C.3 real platform exercises, filtered to atoms 1.1–1.4 |
+| `output.txt` | evidence | the real REPL session |
+| `breaks.md` | evidence | the five breaks, their real results and their fixes |
 
 ## How to run
 

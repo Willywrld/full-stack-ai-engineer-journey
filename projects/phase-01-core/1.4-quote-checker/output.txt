@@ -1,0 +1,34 @@
+>>> line_a
+37.5
+>>> line_b
+34.0
+>>> line_c
+30.0
+>>> subtotal
+101.5
+>>> discount_amount
+10.15
+>>> discounted
+91.35
+>>> tax_amount
+17.3565
+>>> net_total
+108.70649999999999
+>>> within_budget
+True
+>>> within_policy
+True
+>>> approved
+True
+>>> deposit_base
+33
+>>> deposit_remainder
+1
+>>> deposit_first
+34
+>>> deposit_second
+33
+>>> deposit_third
+33
+>>> deposit_check
+True

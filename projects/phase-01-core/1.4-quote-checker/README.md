@@ -2,7 +2,7 @@
 
 **Phase:** 1 — Python Foundations
 **Atom:** 1.4 — Basic operators: arithmetic, comparison, logical
-**Status:** starter — the reference solution follows in the next delivery
+**Status:** solved — the reference solution is in `quote_checker.py`; evidence is still open
 **Folder:** `projects/phase-01-core/1.4-quote-checker/`
 
 ## Realism Contract
@@ -228,7 +228,9 @@ After each break, put the value back. The final file must match the spec.
 | File | State | What it holds |
 |---|---|---|
 | `README.md` | this file | contract, spec, milestones, success criteria |
-| `quote_checker.py` | starter | constants and named expressions; some steps are TODO |
+| `quote_checker.py` | solved | constants and the 17 named expressions, with no later-atom tools |
+| `drills.md` | ready | C.1 nano-drills and their answers |
+| `tickets.md` | ready | C.2 junior tickets and their answer key |
 | `output.txt` | to add at M5 | the real REPL echo |
 | `breaks.md` | to add at M5 | the five breaks and their results |
 
